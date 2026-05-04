@@ -1,0 +1,4 @@
+node_modules
+Client-files/node_modules
+Server-files/node_modules
+.env 
